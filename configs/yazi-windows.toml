@@ -1,0 +1,15 @@
+# Windows · %APPDATA%\yazi\config\yazi.toml
+[opener]
+vim = [
+    { run = "vim %s", desc = "vim", block = true, for = "windows" },
+]
+code = [
+    { run = "code %s", desc = "VSCode", orphan = true, for = "windows" },
+]
+
+[open]
+prepend_rules = [
+    { mime = "text/*", use = [ "vim", "code" ] },
+    { mime = "application/{json,ndjson,javascript,wine-extension-ini}", use = [ "vim", "code" ] },
+    { mime = "inode/empty", use = [ "vim", "code" ] },
+]

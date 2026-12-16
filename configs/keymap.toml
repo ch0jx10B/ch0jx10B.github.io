@@ -1,0 +1,5 @@
+# Windows · %APPDATA%\yazi\config\keymap.toml
+[[mgr.prepend_keymap]]
+on = ["g", "e"]
+run = "shell --orphan 'explorer.exe /select,%h'"
+desc = "在资源管理器中选中当前文件"
